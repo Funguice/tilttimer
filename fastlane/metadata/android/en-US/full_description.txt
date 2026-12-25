@@ -1,0 +1,13 @@
+TiltTimer is an anti-addiction focus timer for Android. Choose a session from 5 minutes to 5 hours, put your phone down flat, and leave it there. The tilt sensor stands guard: pick the phone up mid-session and a warning sound plays until you put it back down.
+
+Features:
+* Sessions from 5 minutes to 5 hours in 5-minute steps, with a short buffer before the timer starts
+* Screen pinning and a foreground guard that pulls you back if you switch apps
+* Finish a session to earn coins, then dress up your pixel fox in the in-app shop (fur colors, outfits, headwear, poses and flying pets)
+* Home-screen widget with your fox
+* Warning sounds, custom audio and volume control, muted by default
+* Themes and English / Traditional Chinese interface
+
+TiltTimer is free, works fully offline, needs no account, and has no INTERNET permission: nothing you do in the app leaves your phone. Honest limit: Android always lets you unpin with your PIN, force-stop or uninstall, so TiltTimer adds friction and ritual rather than a prison.
+
+Website: https://tilttimer.pages.dev

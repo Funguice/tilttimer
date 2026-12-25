@@ -1,0 +1,1 @@
+TiltTimer 1.0.5：設定加入 Instagram 連結，支援按鈕先隱藏。

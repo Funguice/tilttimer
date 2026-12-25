@@ -1,0 +1,277 @@
+<resources>
+    <string name="app_name">TiltTimer</string>
+
+    <!-- Top Bar & Common -->
+    <string name="cd_stats">Stats</string>
+    <string name="cd_shop">Shop</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_preview_sound">Preview</string>
+    <string name="cd_preview_custom_sound">Preview custom audio</string>
+    <string name="action_ok">OK</string>
+    <string name="action_confirm">Done</string>
+    <string name="action_close">Close</string>
+    <string name="action_start">Start</string>
+    <string name="action_pick">Choose</string>
+    <string name="action_change">Change</string>
+    <string name="action_buy">Buy</string>
+    <string name="action_equip">Equip</string>
+    <string name="action_equipped">Equipped</string>
+    <string name="status_owned">Owned</string>
+    <string name="status_trying_on">Previewing</string>
+
+    <!-- Weekdays -->
+    <string name="weekday_sunday">Sunday</string>
+    <string name="weekday_monday">Monday</string>
+    <string name="weekday_tuesday">Tuesday</string>
+    <string name="weekday_wednesday">Wednesday</string>
+    <string name="weekday_thursday">Thursday</string>
+    <string name="weekday_friday">Friday</string>
+    <string name="weekday_saturday">Saturday</string>
+    <string name="weekday_short_mon">Mon</string>
+    <string name="weekday_short_tue">Tue</string>
+    <string name="weekday_short_wed">Wed</string>
+    <string name="weekday_short_thu">Thu</string>
+    <string name="weekday_short_fri">Fri</string>
+    <string name="weekday_short_sat">Sat</string>
+    <string name="weekday_short_sun">Sun</string>
+
+    <!-- Durations -->
+    <string name="duration_min_short">5m</string>
+    <string name="duration_max_short">5h</string>
+    <string name="duration_zero_min">0 min</string>
+    <string name="duration_hours_mins">%1$d h %2$d m</string>
+    <string name="duration_hours">%1$d h</string>
+    <string name="duration_mins">%1$d min</string>
+    <string name="axis_mins">%1$dm</string>
+    <string name="axis_hours">%1$dh</string>
+    <string name="axis_hours_mins">%1$dh%2$dm</string>
+
+    <!-- Running Screen -->
+    <string name="tilt_grace_text">Ready: lay your phone flat</string>
+    <string name="tilt_warning_text">Lay phone flat</string>
+    <string name="cd_muted">Muted</string>
+    <string name="cd_sound_on">Sound on</string>
+    <string name="mute_label_muted">Muted</string>
+    <string name="mute_label_tap">Tap to mute</string>
+
+    <!-- Overlay Permission Dialog -->
+    <string name="overlay_dialog_title">Enable \"Display over other apps\"</string>
+    <string name="overlay_dialog_body">To ensure the countdown immediately brings you back if you switch to another app, please enable \"Display over other apps\" permission.</string>
+    <string name="overlay_dialog_skip">Start anyway</string>
+    <string name="overlay_dialog_open">Open settings</string>
+
+    <!-- Focus Complete Dialog -->
+    <string name="focus_done_title">Focus complete!</string>
+    <string name="focus_done_earned">Earned %1$d coins</string>
+    <string name="focus_done_base">• Base reward: +%1$d</string>
+    <string name="focus_done_perfect_yes">• Perfect focus (+15%%): +%1$d</string>
+    <string name="focus_done_perfect_no">• Perfect focus missed (phone used): +0</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_tab_general">General</string>
+    <string name="settings_tab_sound">Sound</string>
+    <string name="settings_tab_theme">Theme</string>
+    <string name="settings_default_mute_title">Start muted by default</string>
+    <string name="settings_default_mute_on">New sessions start muted automatically</string>
+    <string name="settings_default_mute_off">New sessions start with alerts on</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_system">System</string>
+    <string name="settings_language_zh_tw">繁體中文</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_instagram_title">Follow on Instagram</string>
+    <string name="settings_instagram_desc">@glacey.tilttimer · daily fox outfits</string>
+    <string name="support_not_available">Not available yet</string>
+    <string name="settings_volume_title">Default alert volume</string>
+    <string name="settings_volume_desc">Adjusts this app\'s alert volume only, not your system alarm</string>
+    <string name="settings_sound_prompt">Choose tilt alert sound:</string>
+    <string name="settings_custom_audio_hint">Pick MP3 / WAV / M4A from your device</string>
+    <string name="error_custom_audio_invalid">Cannot use this audio file. Please pick an MP3, WAV, or M4A file.</string>
+    <string name="settings_theme_prompt">Choose app theme color:</string>
+    <string name="settings_theme_random">Random</string>
+    <string name="settings_theme_random_active">Changes on each open · Current: %1$s</string>
+    <string name="settings_theme_random_hint">Pick a different theme color each time you open the app</string>
+    <string name="settings_theme_section_gradient">Gradient</string>
+    <string name="settings_theme_section_solid">Solid</string>
+
+    <!-- Sound Effects -->
+    <string name="sound_alarm">System Alarm</string>
+    <string name="sound_beep">Beep</string>
+    <string name="sound_chime">Chime</string>
+    <string name="sound_bell">Bell</string>
+    <string name="sound_custom">Custom Audio</string>
+
+    <!-- Theme Colors -->
+    <string name="theme_sage">Classic Sage</string>
+    <string name="theme_emerald">Emerald</string>
+    <string name="theme_ocean">Ocean Blue</string>
+    <string name="theme_sakura">Sakura Pink</string>
+    <string name="theme_lavender">Lavender</string>
+    <string name="theme_sunset">Sunset Amber</string>
+    <string name="theme_ruby">Ruby Red</string>
+    <string name="theme_teal">Crystal Teal</string>
+    <string name="theme_aurora_gradient">Aurora Mist</string>
+    <string name="theme_dawn_gradient">Peach Dawn</string>
+    <string name="theme_twilight_gradient">Twilight Star</string>
+    <string name="theme_seafoam_gradient">Seafoam Herb</string>
+
+    <!-- Stats Dialog -->
+    <string name="stats_today">Today</string>
+    <string name="stats_this_week">This week</string>
+    <string name="stats_last_week">Last week</string>
+    <string name="stats_weeks_ago">%1$d weeks ago</string>
+    <string name="stats_prev_week">‹ Prev</string>
+    <string name="stats_next_week">Next ›</string>
+    <string name="stats_week_total">Weekly total %1$s</string>
+    <string name="stats_active_days">%1$d active day(s) this week</string>
+    <string name="stats_tap_bar_hint">Tap a bar to view that day</string>
+    <string name="stats_summary_total">%1$s (%2$s) · Total %3$s</string>
+    <string name="stats_summary_empty">%1$s (%2$s) · No records yet</string>
+
+    <!-- Shop Dialog -->
+    <string name="shop_title">Fox Shop</string>
+    <string name="shop_coins_format">🪙 %1$d</string>
+    <string name="shop_border_thickness">Border thickness</string>
+    <string name="shop_border_none">None</string>
+
+    <!-- Shop Categories -->
+    <string name="shop_cat_accessory">Accessories</string>
+    <string name="shop_cat_headwear">Headwear</string>
+    <string name="shop_cat_pet">Pets</string>
+    <string name="shop_cat_pose">Poses</string>
+    <string name="shop_cat_outfit">Outfits</string>
+    <string name="shop_cat_fur">Fur Colors</string>
+    <string name="shop_cat_legendary">Legendary</string>
+    <string name="shop_cat_widget_bg">Widget BG</string>
+    <string name="shop_cat_widget_border">Widget Frame</string>
+    <string name="shop_cat_click_effect">Tap Effects</string>
+
+    <!-- Shop Items: Accessories -->
+    <string name="shop_item_bowtie">Classic Red Bowtie</string>
+    <string name="shop_item_scarf">Cozy Scarf</string>
+    <string name="shop_item_bell">Golden Bell</string>
+    <string name="shop_item_backpack">Explorer Pack</string>
+    <string name="shop_item_lantern_charm">Shrine Charm</string>
+    <string name="shop_item_cape_starlight">Starlight Cape</string>
+
+    <!-- Shop Items: Headwear -->
+    <string name="shop_item_flower">Sakura Blossom</string>
+    <string name="shop_item_wizard_hat">Wizard Hat</string>
+    <string name="shop_item_sunglasses">Cool Shades</string>
+    <string name="shop_item_crown">Radiant Crown</string>
+    <string name="shop_item_party_hat">Party Hat</string>
+    <string name="shop_item_beret">Painter Beret</string>
+    <string name="shop_item_angel_bow">Velvet Ribbon</string>
+    <string name="shop_item_fox_mask">Festival Fox Mask</string>
+    <string name="shop_item_headphones">Neon Headset</string>
+    <string name="shop_item_chef_hat">Chef Hat</string>
+
+    <!-- Shop Items: Pets -->
+    <string name="shop_item_pet_bluebird">Bluebird Courier</string>
+    <string name="shop_item_pet_slime">Crystal Slime</string>
+    <string name="shop_item_pet_ghost">Sweet Ghost</string>
+    <string name="shop_item_pet_bat">Night Bat</string>
+    <string name="shop_item_pet_fairy">Forest Sprite</string>
+    <string name="shop_item_pet_cat_angel">Angel Cat</string>
+    <string name="shop_item_pet_dragon">Golden Drake</string>
+    <string name="shop_item_pet_shiba_cloud">Cloud Shiba</string>
+    <string name="shop_item_pet_ufo">Mini UFO</string>
+    <string name="shop_item_pet_phoenix">Crimson Phoenix</string>
+    <string name="shop_item_pet_moon_rabbit">Moon Rabbit</string>
+    <string name="shop_item_pet_owl">Starlight Owl</string>
+    <string name="shop_item_pet_koi_lantern">Koi Lantern</string>
+    <string name="shop_item_pet_sakura_butterfly">Sakura Butterfly</string>
+    <string name="shop_item_pet_astronaut_duck">Astro Duck</string>
+    <string name="shop_item_pet_kitsune_spirit">Kitsune Spirit</string>
+    <string name="shop_item_pet_celestial_whale">Celestial Whale</string>
+
+    <!-- Shop Items: Poses -->
+    <string name="shop_item_pose_sit_wave">Friendly Wave</string>
+    <string name="shop_item_pose_loaf">Fox Loaf</string>
+    <string name="shop_item_pose_deepsleep">Blanket Nap</string>
+    <string name="shop_item_pose_stretch">Big Stretch</string>
+    <string name="shop_item_pose_pillow">Pink Pillow</string>
+    <string name="shop_item_pose_belly_rub">Belly Rub</string>
+    <string name="shop_item_pose_tea_time">Tea Time</string>
+    <string name="shop_item_pose_meditate">Zen Meditation</string>
+    <string name="shop_item_pose_book_study">Bookworm</string>
+    <string name="shop_item_pose_dive_snow">Snow Dive</string>
+    <string name="shop_item_pose_picnic_bento">Picnic Onigiri</string>
+    <string name="shop_item_pose_kotatsu">Warm Kotatsu</string>
+    <string name="shop_item_pose_stargaze">Stargazing</string>
+    <string name="shop_item_pose_guitar">Acoustic Guitar</string>
+    <string name="shop_item_pose_onsen">Hot Spring</string>
+    <string name="shop_item_pose_gaming">Gamer Fox</string>
+
+    <!-- Shop Items: Outfits -->
+    <string name="shop_item_detective">Detective Cloak</string>
+    <string name="shop_item_peter_pan">Storybook Tunic</string>
+    <string name="shop_item_king_robe">Royal Robe</string>
+    <string name="shop_item_kimono">Classic Kimono</string>
+    <string name="shop_item_shrine_miko">Shrine Robe</string>
+    <string name="shop_item_astronaut">Space Suit</string>
+    <string name="shop_item_samurai">Samurai Armor</string>
+    <string name="shop_item_phantom_thief">Phantom Tux</string>
+
+    <!-- Shop Items: Fur -->
+    <string name="shop_item_fur_snow">Snow Silver</string>
+    <string name="shop_item_fur_gold">Imperial Gold</string>
+    <string name="shop_item_fur_obsidian">Obsidian</string>
+    <string name="shop_item_fur_lavender">Amethyst Night</string>
+    <string name="shop_item_fur_mint">Mint Aurora</string>
+    <string name="shop_item_fur_crimson">Crimson Flame</string>
+    <string name="shop_item_fur_pink">Sakura Blush</string>
+    <string name="shop_item_fur_matcha">Uji Matcha</string>
+    <string name="shop_item_fur_shadow">Phantom Mist</string>
+    <string name="shop_item_fur_rose_gold">Rose Gold</string>
+    <string name="shop_item_fur_galaxy">Nebula Aurora</string>
+
+    <!-- Shop Items: Legendary -->
+    <string name="shop_item_wings">Angel Wings</string>
+    <string name="shop_item_sakura_bloom">Sakura Storm</string>
+    <string name="shop_item_halo">Galaxy Halo</string>
+    <string name="shop_item_cyber_matrix">Cyber Matrix</string>
+    <string name="shop_item_dragon_aura">Golden Aura</string>
+    <string name="shop_item_phoenix_wings">Phoenix Wings</string>
+    <string name="shop_item_abyssal_crown">Abyssal Crown</string>
+    <string name="shop_item_starfall_orbit">Starfall Orbit</string>
+    <string name="shop_item_kitsune_nine_tails">Nine-Tails Aura</string>
+
+    <!-- Shop Items: Widget BG -->
+    <string name="shop_item_wbg_black">Pure Black</string>
+    <string name="shop_item_wbg_starry">Starry Sky</string>
+    <string name="shop_item_wbg_forest">Dawn Forest</string>
+    <string name="shop_item_wbg_cloud">Dreamy Clouds</string>
+    <string name="shop_item_wbg_cyber">Cyber Neon</string>
+    <string name="shop_item_wbg_sunset">Sunset Glow</string>
+    <string name="shop_item_wbg_matrix_rain">Matrix Rain</string>
+    <string name="shop_item_wbg_sakura_garden">Night Sakura</string>
+    <string name="shop_item_wbg_underwater">Deep Ocean</string>
+    <string name="shop_item_wbg_volcano">Volcano Ember</string>
+
+    <!-- Shop Items: Widget Border -->
+    <string name="shop_item_wborder_default">Follow Fur</string>
+    <string name="shop_item_wborder_white">Minimal White</string>
+    <string name="shop_item_wborder_black">Obsidian Black</string>
+    <string name="shop_item_wborder_gold">Royal Gold</string>
+    <string name="shop_item_wborder_sakura">Sakura Frame</string>
+    <string name="shop_item_wborder_mint">Mint Frame</string>
+    <string name="shop_item_wborder_sky">Sky Blue</string>
+    <string name="shop_item_wborder_lavender">Lavender Frame</string>
+    <string name="shop_item_wborder_crimson">Crimson Flame</string>
+    <string name="shop_item_wborder_neon">Neon Cyan</string>
+    <string name="shop_item_wborder_aurora">Aurora Prism</string>
+
+    <!-- Shop Items: Click Effects -->
+    <string name="shop_item_click_heart">Heart Pop</string>
+    <string name="shop_item_click_star">Star Spark</string>
+    <string name="shop_item_click_spark">Magic Spark</string>
+    <string name="shop_item_click_bubble">Prism Bubbles</string>
+    <string name="shop_item_click_lightning">Lightning Zap</string>
+
+    <!-- Lock Service Notification -->
+    <string name="notif_channel_lock_name">Focus Guard</string>
+    <string name="notif_channel_lock_desc">Keeps your phone focused during countdown sessions</string>
+    <string name="notif_lock_title">Focus session in progress</string>
+    <string name="notif_lock_text">Stay focused on your goal</string>
+</resources>

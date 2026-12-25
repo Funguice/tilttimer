@@ -1,0 +1,277 @@
+<resources>
+    <string name="app_name">TiltTimer</string>
+
+    <!-- Top Bar & Common -->
+    <string name="cd_stats">統計</string>
+    <string name="cd_shop">商店</string>
+    <string name="cd_settings">設定</string>
+    <string name="cd_preview_sound">試聽</string>
+    <string name="cd_preview_custom_sound">試聽自訂音檔</string>
+    <string name="action_ok">OK</string>
+    <string name="action_confirm">確定</string>
+    <string name="action_close">關閉</string>
+    <string name="action_start">開始</string>
+    <string name="action_pick">選擇</string>
+    <string name="action_change">更換</string>
+    <string name="action_buy">購買</string>
+    <string name="action_equip">裝備</string>
+    <string name="action_equipped">已裝備</string>
+    <string name="status_owned">已擁有</string>
+    <string name="status_trying_on">試穿中</string>
+
+    <!-- Weekdays -->
+    <string name="weekday_sunday">星期日</string>
+    <string name="weekday_monday">星期一</string>
+    <string name="weekday_tuesday">星期二</string>
+    <string name="weekday_wednesday">星期三</string>
+    <string name="weekday_thursday">星期四</string>
+    <string name="weekday_friday">星期五</string>
+    <string name="weekday_saturday">星期六</string>
+    <string name="weekday_short_mon">週一</string>
+    <string name="weekday_short_tue">週二</string>
+    <string name="weekday_short_wed">週三</string>
+    <string name="weekday_short_thu">週四</string>
+    <string name="weekday_short_fri">週五</string>
+    <string name="weekday_short_sat">週六</string>
+    <string name="weekday_short_sun">週日</string>
+
+    <!-- Durations -->
+    <string name="duration_min_short">5分</string>
+    <string name="duration_max_short">5小時</string>
+    <string name="duration_zero_min">0 分鐘</string>
+    <string name="duration_hours_mins">%1$d 小時 %2$d 分鐘</string>
+    <string name="duration_hours">%1$d 小時</string>
+    <string name="duration_mins">%1$d 分鐘</string>
+    <string name="axis_mins">%1$d分</string>
+    <string name="axis_hours">%1$d小時</string>
+    <string name="axis_hours_mins">%1$dh%2$dm</string>
+
+    <!-- Running Screen -->
+    <string name="tilt_grace_text">準備開始：請放平手機</string>
+    <string name="tilt_warning_text">請平放手機</string>
+    <string name="cd_muted">已禁音</string>
+    <string name="cd_sound_on">聲音開啟</string>
+    <string name="mute_label_muted">禁音中</string>
+    <string name="mute_label_tap">點擊以禁音</string>
+
+    <!-- Overlay Permission Dialog -->
+    <string name="overlay_dialog_title">開啟「在其他應用程式上層顯示」</string>
+    <string name="overlay_dialog_body">為了保證在倒數計時期間（若切換到其他任何介面）能立刻彈回本程式，請開啟「在其他應用程式上層顯示」權限。</string>
+    <string name="overlay_dialog_skip">直接開始</string>
+    <string name="overlay_dialog_open">前往開啟</string>
+
+    <!-- Focus Complete Dialog -->
+    <string name="focus_done_title">🎉 恭喜完成專注！</string>
+    <string name="focus_done_earned">獲得 %1$d 代幣</string>
+    <string name="focus_done_base">• 基礎專注獎勵：+%1$d</string>
+    <string name="focus_done_perfect_yes">• 完美專注 (+15%%)：+%1$d</string>
+    <string name="focus_done_perfect_no">• 完美專注未達成 (中途使用手機)：+0</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">設定</string>
+    <string name="settings_tab_general">一般</string>
+    <string name="settings_tab_sound">提醒音效</string>
+    <string name="settings_tab_theme">主題外觀</string>
+    <string name="settings_default_mute_title">開始計時預設禁音</string>
+    <string name="settings_default_mute_on">每次開始計時自動為禁音狀態</string>
+    <string name="settings_default_mute_off">每次開始計時預設開啟提醒聲</string>
+    <string name="settings_language_title">語言</string>
+    <string name="settings_language_system">跟隨系統</string>
+    <string name="settings_language_zh_tw">繁體中文</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_instagram_title">追蹤 Instagram</string>
+    <string name="settings_instagram_desc">@glacey.tilttimer · 每天的小狐狸穿搭</string>
+    <string name="support_not_available">未開放</string>
+    <string name="settings_volume_title">預設提醒音量</string>
+    <string name="settings_volume_desc">僅調整本 App 提醒聲，不會改變手機系統鬧鐘音量</string>
+    <string name="settings_sound_prompt">選擇傾斜警告提醒音效：</string>
+    <string name="settings_custom_audio_hint">從手機選擇 MP3 / WAV / M4A 音檔</string>
+    <string name="error_custom_audio_invalid">無法使用此音檔，請選擇 MP3、WAV 或 M4A 等音訊檔案</string>
+    <string name="settings_theme_prompt">選擇全站主題色彩：</string>
+    <string name="settings_theme_random">隨機</string>
+    <string name="settings_theme_random_active">每次開啟自動換色 · 目前：%1$s</string>
+    <string name="settings_theme_random_hint">每次開啟程式都換上不同主題色</string>
+    <string name="settings_theme_section_gradient">漸層主題</string>
+    <string name="settings_theme_section_solid">單色主題</string>
+
+    <!-- Sound Effects -->
+    <string name="sound_alarm">系統鬧鐘</string>
+    <string name="sound_beep">蜂鳴</string>
+    <string name="sound_chime">晶瑩</string>
+    <string name="sound_bell">鈴聲</string>
+    <string name="sound_custom">自訂音檔</string>
+
+    <!-- Theme Colors -->
+    <string name="theme_sage">經典鼠尾草綠</string>
+    <string name="theme_emerald">活力翡翠綠</string>
+    <string name="theme_ocean">澄澈海洋藍</string>
+    <string name="theme_sakura">夢幻櫻花粉</string>
+    <string name="theme_lavender">沉靜薰衣草紫</string>
+    <string name="theme_sunset">溫暖夕陽橘</string>
+    <string name="theme_ruby">熱情寶石紅</string>
+    <string name="theme_teal">冰晶湖水青</string>
+    <string name="theme_aurora_gradient">極光薄霧漸層</string>
+    <string name="theme_dawn_gradient">晨曦蜜桃漸層</string>
+    <string name="theme_twilight_gradient">暮色星夜漸層</string>
+    <string name="theme_seafoam_gradient">晴空草本漸層</string>
+
+    <!-- Stats Dialog -->
+    <string name="stats_today">今天</string>
+    <string name="stats_this_week">本週</string>
+    <string name="stats_last_week">上週</string>
+    <string name="stats_weeks_ago">%1$d週前</string>
+    <string name="stats_prev_week">‹ 上週</string>
+    <string name="stats_next_week">下週 ›</string>
+    <string name="stats_week_total">週合計 %1$s</string>
+    <string name="stats_active_days">本週有 %1$d 天完成專注</string>
+    <string name="stats_tap_bar_hint">點擊右側長條可查看單日紀錄</string>
+    <string name="stats_summary_total">%1$s (%2$s) · 合計 %3$s</string>
+    <string name="stats_summary_empty">%1$s (%2$s) · 尚無專注紀錄</string>
+
+    <!-- Shop Dialog -->
+    <string name="shop_title">狐狸小舖</string>
+    <string name="shop_coins_format">🪙 %1$d 代幣</string>
+    <string name="shop_border_thickness">外框厚度</string>
+    <string name="shop_border_none">無框</string>
+
+    <!-- Shop Categories -->
+    <string name="shop_cat_accessory">小配件</string>
+    <string name="shop_cat_headwear">頭飾</string>
+    <string name="shop_cat_pet">寵物</string>
+    <string name="shop_cat_pose">姿勢</string>
+    <string name="shop_cat_outfit">整套服裝</string>
+    <string name="shop_cat_fur">稀有毛色</string>
+    <string name="shop_cat_legendary">傳說級</string>
+    <string name="shop_cat_widget_bg">小工具背景</string>
+    <string name="shop_cat_widget_border">小工具外框</string>
+    <string name="shop_cat_click_effect">點擊特效</string>
+
+    <!-- Shop Items: Accessories -->
+    <string name="shop_item_bowtie">經典紅領結</string>
+    <string name="shop_item_scarf">暖心圍巾</string>
+    <string name="shop_item_bell">金色鈴鐺</string>
+    <string name="shop_item_backpack">冒險小背包</string>
+    <string name="shop_item_lantern_charm">神社御守結</string>
+    <string name="shop_item_cape_starlight">星夜小斗篷</string>
+
+    <!-- Shop Items: Headwear -->
+    <string name="shop_item_flower">櫻花小花</string>
+    <string name="shop_item_wizard_hat">魔法巫師帽</string>
+    <string name="shop_item_sunglasses">酷黑墨鏡</string>
+    <string name="shop_item_crown">璀璨皇冠</string>
+    <string name="shop_item_party_hat">彩色派對帽</string>
+    <string name="shop_item_beret">畫家貝雷帽</string>
+    <string name="shop_item_angel_bow">絲絨大蝴蝶結</string>
+    <string name="shop_item_fox_mask">祭典天狐面具</string>
+    <string name="shop_item_headphones">霓虹電競耳機</string>
+    <string name="shop_item_chef_hat">法式主廚帽</string>
+
+    <!-- Shop Items: Pets -->
+    <string name="shop_item_pet_bluebird">青鳥信使</string>
+    <string name="shop_item_pet_slime">晶瑩史萊姆</string>
+    <string name="shop_item_pet_ghost">甜心小幽靈</string>
+    <string name="shop_item_pet_bat">酷黑小蝠寶</string>
+    <string name="shop_item_pet_fairy">森林光靈</string>
+    <string name="shop_item_pet_cat_angel">飛天天使貓</string>
+    <string name="shop_item_pet_dragon">小金龍</string>
+    <string name="shop_item_pet_shiba_cloud">雲朵柴犬</string>
+    <string name="shop_item_pet_ufo">星際小幽浮</string>
+    <string name="shop_item_pet_phoenix">赤焰鳳凰</string>
+    <string name="shop_item_pet_moon_rabbit">騎月萌兔</string>
+    <string name="shop_item_pet_owl">星空貓頭鷹</string>
+    <string name="shop_item_pet_koi_lantern">錦鯉花燈</string>
+    <string name="shop_item_pet_sakura_butterfly">櫻舞幻蝶</string>
+    <string name="shop_item_pet_astronaut_duck">太空鴨鴨</string>
+    <string name="shop_item_pet_kitsune_spirit">九尾妖狐靈</string>
+    <string name="shop_item_pet_celestial_whale">星海小藍鯨</string>
+
+    <!-- Shop Items: Poses -->
+    <string name="shop_item_pose_sit_wave">熱情招手</string>
+    <string name="shop_item_pose_loaf">貓貓母雞蹲</string>
+    <string name="shop_item_pose_deepsleep">熟睡毛毯</string>
+    <string name="shop_item_pose_stretch">元氣伸懶腰</string>
+    <string name="shop_item_pose_pillow">粉紅軟枕</string>
+    <string name="shop_item_pose_belly_rub">翻肚討摸</string>
+    <string name="shop_item_pose_tea_time">悠閒下午茶</string>
+    <string name="shop_item_pose_meditate">禪意冥想</string>
+    <string name="shop_item_pose_book_study">學霸讀書</string>
+    <string name="shop_item_pose_dive_snow">跳雪倒栽蔥</string>
+    <string name="shop_item_pose_picnic_bento">野餐飯糰</string>
+    <string name="shop_item_pose_kotatsu">暖呼呼被爐</string>
+    <string name="shop_item_pose_stargaze">星空望遠鏡</string>
+    <string name="shop_item_pose_guitar">民謠吉他手</string>
+    <string name="shop_item_pose_onsen">溫泉泡湯</string>
+    <string name="shop_item_pose_gaming">電競宅狐</string>
+
+    <!-- Shop Items: Outfits -->
+    <string name="shop_item_detective">英倫偵探披風</string>
+    <string name="shop_item_peter_pan">彼得潘童話裝</string>
+    <string name="shop_item_king_robe">皇家禮服</string>
+    <string name="shop_item_kimono">典雅和服</string>
+    <string name="shop_item_shrine_miko">緋袴巫女服</string>
+    <string name="shop_item_astronaut">星際太空衣</string>
+    <string name="shop_item_samurai">武士黑甲冑</string>
+    <string name="shop_item_phantom_thief">怪盜紳士裝</string>
+
+    <!-- Shop Items: Fur -->
+    <string name="shop_item_fur_snow">白銀雪狐皮</string>
+    <string name="shop_item_fur_gold">帝王金狐皮</string>
+    <string name="shop_item_fur_obsidian">曜石黑狐皮</string>
+    <string name="shop_item_fur_lavender">紫晶星夜皮</string>
+    <string name="shop_item_fur_mint">薄荷極光皮</string>
+    <string name="shop_item_fur_crimson">赤焰熱血皮</string>
+    <string name="shop_item_fur_pink">櫻粉甜心皮</string>
+    <string name="shop_item_fur_matcha">宇治抹茶皮</string>
+    <string name="shop_item_fur_shadow">幽靈幻影皮</string>
+    <string name="shop_item_fur_rose_gold">玫瑰鎏金皮</string>
+    <string name="shop_item_fur_galaxy">星雲極光皮</string>
+
+    <!-- Shop Items: Legendary -->
+    <string name="shop_item_wings">天使羽翼</string>
+    <string name="shop_item_sakura_bloom">櫻花落羽風暴</string>
+    <string name="shop_item_halo">星河光環</string>
+    <string name="shop_item_cyber_matrix">賽博立體矩陣</string>
+    <string name="shop_item_dragon_aura">金色氣焰</string>
+    <string name="shop_item_phoenix_wings">鳳凰九天翼</string>
+    <string name="shop_item_abyssal_crown">深淵星核王權</string>
+    <string name="shop_item_starfall_orbit">十二星辰軌跡</string>
+    <string name="shop_item_kitsune_nine_tails">神聖九尾光輪</string>
+
+    <!-- Shop Items: Widget BG -->
+    <string name="shop_item_wbg_black">純黑靜謐</string>
+    <string name="shop_item_wbg_starry">璀璨星空</string>
+    <string name="shop_item_wbg_forest">晨曦森林</string>
+    <string name="shop_item_wbg_cloud">夢幻雲海</string>
+    <string name="shop_item_wbg_cyber">霓虹賽博</string>
+    <string name="shop_item_wbg_sunset">日落霞光</string>
+    <string name="shop_item_wbg_matrix_rain">黑客雨陣</string>
+    <string name="shop_item_wbg_sakura_garden">夜櫻神宮</string>
+    <string name="shop_item_wbg_underwater">深海藍鯨</string>
+    <string name="shop_item_wbg_volcano">熾熱火山</string>
+
+    <!-- Shop Items: Widget Border -->
+    <string name="shop_item_wborder_default">跟隨毛色</string>
+    <string name="shop_item_wborder_white">極簡純白</string>
+    <string name="shop_item_wborder_black">曜石純黑</string>
+    <string name="shop_item_wborder_gold">榮耀鎏金</string>
+    <string name="shop_item_wborder_sakura">櫻花粉框</string>
+    <string name="shop_item_wborder_mint">薄荷青綠</string>
+    <string name="shop_item_wborder_sky">晴空湛藍</string>
+    <string name="shop_item_wborder_lavender">薰衣紫晶</string>
+    <string name="shop_item_wborder_crimson">緋紅赤焰</string>
+    <string name="shop_item_wborder_neon">霓虹電青</string>
+    <string name="shop_item_wborder_aurora">極光幻彩</string>
+
+    <!-- Shop Items: Click Effects -->
+    <string name="shop_item_click_heart">愛心泡泡</string>
+    <string name="shop_item_click_star">閃亮星芒</string>
+    <string name="shop_item_click_spark">魔法火花</string>
+    <string name="shop_item_click_bubble">七彩泡泡</string>
+    <string name="shop_item_click_lightning">電流激盪</string>
+
+    <!-- Lock Service Notification -->
+    <string name="notif_channel_lock_name">鎖定計時專注守護</string>
+    <string name="notif_channel_lock_desc">在倒數計時期間確保手機維持鎖定專注狀態</string>
+    <string name="notif_lock_title">專注倒數進行中</string>
+    <string name="notif_lock_text">手機鎖定中，請專注當前目標</string>
+</resources>

@@ -1,0 +1,1 @@
+First F-Droid release: tilt-guarded focus sessions, pixel fox shop and widget, fully offline.

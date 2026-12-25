@@ -1,0 +1,1 @@
+TiltTimer 1.0.5: Instagram link in settings, support button hidden until receiving opens.
